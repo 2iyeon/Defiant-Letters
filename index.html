@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Defiant Words</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="poster">
+
+    <!-- Title: static, two layers (brown blur shadow + white fill with brown stroke) -->
+    <div class="title-wrap">
+      <div class="title-layer title-shadow" id="tg" style="position: absolute; top: 36px; left:22px;"> Defiant Words </div>
+      <div class="title-layer title-front"  id="tm" style="position: absolute; top: 36px; left:22px;"> Defiant Words </div>
+    </div>
+
+    <!-- Body paragraphs: populated and animated by letter physics in script.js -->
+    <div id="p1" style="position:absolute;top:220px;left:36px;right:22px;"></div>
+    <div id="p2" style="position:absolute;top:1000px;left:316px;right:22px;"></div>
+
+    <!-- Footer: entirely static HTML/CSS, no physics -->
+    <div class="mono-big" id="f-dc" style="position: absolute; left:42px; top:1500px;">defiant<br>characters</div>
+    <div class="mono-mid" id="f-ct" style="position: absolute; left:40px; top:1700px;">coding typography<br>that misbehaves</div>
+    <div class="sm-dark"  id="f-ws" style="position: absolute; left:32px; top: 1800px;">Workshop<br>with Vera van de Seyp<br>in the &#201;cole cantonale <br> d&#8217;art de Lausanne<br>Master of Type Design</div>
+    <div class="sm-white" id="f-desc" style="position:absolute;left:620px;right:22px;top:1638px;">As designers, entrepreneurs and architects of digital culture we feel the urge to refocus how we deal with our digital futures. Designing Friction is a proposal to change the way we think when producing or interacting with digital technology. <br> — Designing Friction <br> — Luna Maurer, Roel Wouters</div>
+    <div class="mono-big2" id="f-dc2" style="position:absolute; right:40px; bottom:20px; text-align:right;"> when letters cease <br> to be passive vehicles <br> of meaning </div>
+    <div class="sm-dark"  style="position:absolute; left:32px; bottom:18px;">5, avenue du Temple, CH-1020 Renens VD, Switzerland</div>
+
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
